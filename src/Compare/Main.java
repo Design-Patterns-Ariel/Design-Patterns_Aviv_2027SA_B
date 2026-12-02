@@ -1,3 +1,5 @@
+package Compare;
+
 import java.util.*;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -17,7 +19,7 @@ class Main {
 ////        sortGrade(students);
 //        Arrays.sort(students);
 //
-//        System.out.println("\n----------- Sort Student (Avg) -------------------------");
+//        System.out.println("\n----------- Sort Compare.Student (Avg) -------------------------");
 //        for (int i = 0; i < size; i++) {
 //            System.out.printf("( Grade %d Avg %.2f )", students[i].getGrade(), students[i].getAvg());
 //        }
