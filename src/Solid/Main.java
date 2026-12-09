@@ -2,16 +2,16 @@ package Solid;
 
 public class Main {
     public static void main(String[] args) {
-        solid.srp.Main.main(args);
+        Solid.srp.Main.main(args);
         System.out.println();
-        solid.ocp.Main.main(args);
+        Solid.ocp.Main.main(args);
         System.out.println();
-        solid.lsp.Main.main(args);
+        Solid.lsp.Main.main(args);
         System.out.println();
-        solid.isp.Main.main(args);
+        Solid.isp.Main.main(args);
         System.out.println();
-        solid.dip.Main.main(args);
+        Solid.dip.Main.main(args);
         System.out.println();
-        solid.exercise.Main.main(args);
+        Solid.exercise.Main.main(args);
     }
 }

@@ -1,10 +1,10 @@
 package Solid.lsp;
 
-import solid.lsp.good.Shape;
-import solid.lsp.good.Flyable;
+import Solid.lsp.good.Shape;
+import Solid.lsp.good.Flyable;
 
 public class Main {
-    private static int resize(solid.lsp.bad.Rectangle r) {
+    private static int resize(Solid.lsp.bad.Rectangle r) {
         r.setWidth(5);
         r.setHeight(4);
         return r.getArea();
@@ -14,11 +14,11 @@ public class Main {
     private static void makeFly(Flyable bird) { bird.fly(); }
 
     public static void main(String[] args) {
-        int rectangle = resize(new solid.lsp.bad.Rectangle(2, 2));
-        int square = resize(new solid.lsp.bad.Square(2));
+        int rectangle = resize(new Solid.lsp.bad.Rectangle(2, 2));
+        int square = resize(new Solid.lsp.bad.Square(2));
         System.out.println("LSP - before: expected 20, Rectangle = " + rectangle + ", Square = " + square);
         if (rectangle != 20 || square != 16) throw new AssertionError();
-        solid.lsp.bad.Bird bird = new solid.lsp.bad.Penguin();
+        Solid.lsp.bad.Bird bird = new Solid.lsp.bad.Penguin();
         try {
             bird.fly();
             throw new AssertionError("Expected unsupported flight");
@@ -26,10 +26,10 @@ public class Main {
             System.out.println(e.getMessage());
         }
         System.out.println("LSP - after");
-        printArea(new solid.lsp.good.Rectangle(5, 4));
-        printArea(new solid.lsp.good.Square(4));
-        makeFly(new solid.lsp.good.Eagle());
-        solid.lsp.good.Bird penguin = new solid.lsp.good.Penguin();
+        printArea(new Solid.lsp.good.Rectangle(5, 4));
+        printArea(new Solid.lsp.good.Square(4));
+        makeFly(new Solid.lsp.good.Eagle());
+        Solid.lsp.good.Bird penguin = new Solid.lsp.good.Penguin();
         System.out.println("Non-flying bird: " + penguin.getClass().getSimpleName());
     }
 }

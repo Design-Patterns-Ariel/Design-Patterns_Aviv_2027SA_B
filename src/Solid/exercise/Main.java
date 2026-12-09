@@ -1,13 +1,13 @@
 package Solid.exercise;
 
 import java.util.List;
-import solid.exercise.good.*;
+import Solid.exercise.good.*;
 
 public class Main {
     public static void main(String[] args) {
         Order order = new Order("student@example.test", List.of(new Product("Book", 40), new Product("Pen", 10)));
         System.out.println("Exercise - before");
-        new solid.exercise.bad.OrderManager().processOrder(order, "Credit");
+        new Solid.exercise.bad.OrderManager().processOrder(order, "Credit");
         System.out.println("Exercise - after");
         var manager = new OrderManager(new ApplePay(), new SqlOrderRepository(), new EmailNotifier(), new PdfReportGenerator());
         manager.processOrder(order);
